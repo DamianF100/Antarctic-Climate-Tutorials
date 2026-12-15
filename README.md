@@ -15,7 +15,11 @@ possible futures* (submitted to Weather and Climate Dynamics). Data and code:
 
 | | Notebook | Idea |
 |---|---|---|
+<<<<<<< HEAD
 | **Basics** | 00 Working with climate data | netCDF, metadata, units, projections, area-weighted means |
+=======
+| **Basics** | 00 Working with climate data | netCDF, metadata, units, projections, area-weighted means  |
+>>>>>>> efd4ac91216c568b6c53aedfdf237e7d9e2f8992
 | **Quantities** | 01 SAM and ENSO | compute both indices from ERA5, compare with Marshall and NOAA |
 | | 02 Sea ice | extent, area, trends and sectors from 47 years of satellite data |
 | | 03 Surface mass balance | *P − E* from HCLIM, masks, mass budget with GRACE and discharge |
@@ -59,8 +63,7 @@ Notebook) to run the notebooks; both are installed in step 2.
 
 3. **Create a free [Climate Data Store](https://cds.climate.copernicus.eu)
    account** for notebooks 01 and 02, and copy your API key. Notebook 01
-   explains where to put it. **Do not commit a notebook that contains your
-   key.**
+   explains where to put it.
 
 4. **Start Jupyter** in the repository folder and open
    `notebooks/00_climate_data_basics.ipynb`:
