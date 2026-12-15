@@ -14,7 +14,7 @@ possible futures* (submitted to Weather and Climate Dynamics). Data and code:
 ## Structure
 
 | | Notebook | Idea |
-|---|---|---|---|
+|---|---|---|
 | **Basics** | 00 Working with climate data | netCDF, metadata, units, projections, area-weighted means  |
 | **Quantities** | 01 SAM and ENSO | compute both indices from ERA5, compare with Marshall and NOAA |
 | | 02 Sea ice | extent, area, trends and sectors from 47 years of satellite data |
