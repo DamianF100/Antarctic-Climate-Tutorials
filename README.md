@@ -14,8 +14,8 @@ possible futures* (submitted to Weather and Climate Dynamics). Data and code:
 ## Structure
 
 | | Notebook | Idea |
-|---|---|---|---|
-| **Basics** | 00 Working with climate data | netCDF, metadata, units, projections, area-weighted means  |
+|---|---|---|
+| **Basics** | 00 Working with climate data | netCDF, metadata, units, projections, area-weighted means |
 | **Quantities** | 01 SAM and ENSO | compute both indices from ERA5, compare with Marshall and NOAA |
 | | 02 Sea ice | extent, area, trends and sectors from 47 years of satellite data |
 | | 03 Surface mass balance | *P − E* from HCLIM, masks, mass budget with GRACE and discharge |
@@ -39,19 +39,57 @@ regression in 05. Every notebook also has exercises with hidden solutions.
 
 ## Getting started
 
-1. **Install the packages** :
- `pip install -r requirements.txt`.
+You need Python 3.10 or newer and **Jupyter** (JupyterLab or Jupyter
+Notebook) to run the notebooks; both are installed in step 2.
 
-2. **Create a free [Climate Data Store](https://cds.climate.copernicus.eu)
+1. **Clone the repository** (or download it as a ZIP from the green *Code*
+   button on GitHub):
+
+   ```bash
+   git clone https://github.com/DamianF100/Antarctic-Climate-Tutorials.git
+   cd Antarctic-Climate-Tutorials
+   ```
+
+2. **Install the packages**, including Jupyter, preferably in a fresh virtual
+   or conda environment:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Create a free [Climate Data Store](https://cds.climate.copernicus.eu)
    account** for notebooks 01 and 02, and copy your API key. Notebook 01
    explains where to put it. **Do not commit a notebook that contains your
    key.**
 
-3. **Start with** `00_climate_data_basics.ipynb` in `jupyter lab`.
+4. **Start Jupyter** in the repository folder and open
+   `notebooks/00_climate_data_basics.ipynb`:
+
+   ```bash
+   jupyter lab
+   ```
 
 The notebooks download everything they need into `data/` (ignored by git) and
 skip files that already exist. Notebook 03 downloads about 1 GB; its RACMO
 extra streams a 6.9 GB archive and keeps one file.
+
+### Running in Google Colab
+
+No installation needed, but Colab forgets all files when the session ends, and
+notebooks 04 and 05 need the files written by 01–03. Keep the repository on
+your Google Drive and run this cell at the top of each notebook:
+
+```python
+from google.colab import drive
+drive.mount("/content/drive")
+%cd /content/drive/MyDrive
+!git clone -q https://github.com/DamianF100/Antarctic-Climate-Tutorials.git || true
+%cd Antarctic-Climate-Tutorials/notebooks
+!pip install -q -r ../requirements.txt
+```
+
+The downloads then count against your Drive storage (notebook 03 alone about
+1 GB).
 
 ## Data sources
 
@@ -61,4 +99,17 @@ extra streams a 6.9 GB archive and keeps one file.
 * GRACE/GRACE-FO mass change: [Zenodo 20628977](https://doi.org/10.5281/zenodo.20628977); ice discharge: [Zenodo 15826972](https://doi.org/10.5281/zenodo.15826972)
 * RACMO2.4 sublimation: [Zenodo 16902106](https://doi.org/10.5281/zenodo.16902106)
 * Masks and projections of the paper: [Zenodo 24834805](https://doi.org/10.5281/zenodo.24834805)
+
+## Acknowledgements
+
+Written at the suggestion of Ruth Mottram (DMI). The simulations are part of
+the EU Horizon 2020 project PolarRES. Satellite data from EUMETSAT OSI SAF,
+the ESA Climate Change Initiative and the Copernicus Climate Change Service.
+
+## Author
+
+Damian Forck, Norwegian University of Science and Technology (NTNU)
+[ORCID 0009-0003-1702-9539](https://orcid.org/0009-0003-1702-9539) ·
+Questions, errors or ideas: damian.t.forck@ntnu.no
+
 
