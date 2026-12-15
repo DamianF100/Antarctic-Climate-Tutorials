@@ -50,9 +50,7 @@ Notebook) to run the notebooks; both are installed in step 2.
    cd Antarctic-Climate-Tutorials
    ```
 
-2. **Install the packages**, including Jupyter, preferably in a fresh virtual
-   or conda environment:
-
+2. **Install the packages**, including Jupyter
    ```bash
    pip install -r requirements.txt
    ```
