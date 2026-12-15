@@ -44,8 +44,7 @@ regression in 05. Every notebook also has exercises with hidden solutions.
 
 2. **Create a free [Climate Data Store](https://cds.climate.copernicus.eu)
    account** for notebooks 01 and 02, and copy your API key. Notebook 01
-   explains where to put it. **Do not commit a notebook that contains your
-   key.**
+   explains where to put it.
 
 3. **Start with** `00_climate_data_basics.ipynb` in `jupyter lab`.
 
