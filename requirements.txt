@@ -1,0 +1,12 @@
+xarray
+netcdf4
+dask
+numpy
+pandas
+scipy
+matplotlib
+cartopy
+pyproj
+cdsapi
+pymannkendall
+jupyterlab

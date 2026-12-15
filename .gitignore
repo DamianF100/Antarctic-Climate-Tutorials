@@ -1,0 +1,11 @@
+# downloaded and processed data (re-created by the notebooks)
+data/
+
+# credentials
+.cdsapirc
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
