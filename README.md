@@ -93,7 +93,7 @@ The downloads then count against your Drive storage (notebook 03 alone about
 ## Data sources
 
 * PolarRES HCLIM and RACMO runs: [DMI CORDEX server](https://cordex.dmi.dk/thredds/fileServer/esg_cordex/PolarRes/ANT-12/)
-* ERA5 and OSI SAF sea ice concentration: [Copernicus Climate Data Store](https://cds.climate.copernicus.eu)
+* ERA5, and OSI SAF and ESA CCI sea ice concentration: [Copernicus Climate Data Store](https://cds.climate.copernicus.eu)
 * SAM index: [British Antarctic Survey (Marshall)](https://legacy.bas.ac.uk/met/gjma/newsam.1957.2007.txt); Niño 3.4: [NOAA PSL](https://psl.noaa.gov/data/correlation/nina34.anom.data)
 * GRACE/GRACE-FO mass change: [Zenodo 20628977](https://doi.org/10.5281/zenodo.20628977); ice discharge: [Zenodo 15826972](https://doi.org/10.5281/zenodo.15826972)
 * RACMO2.4 sublimation: [Zenodo 16902106](https://doi.org/10.5281/zenodo.16902106)
