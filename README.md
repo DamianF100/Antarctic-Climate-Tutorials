@@ -100,7 +100,7 @@ The downloads then count against your Drive storage (notebook 03 alone about
 ## Acknowledgements
 
 The simulations are part of the EU Horizon 2020 project PolarRES. Satellite data from EUMETSAT OSI SAF,
-the ESA Climate Change Initiative and the Copernicus Climate Change Service. Written at the suggestion of Ruth Mottram (DMI).
+the ESA Climate Change Initiative and the Copernicus Climate Change Service. Developed in collaboration with the ESA project Polar Ice Sheets in Climate models and Earth Observation (PISCO) ESA Contract No. 4000148150/25/I-LR. Written at the suggestion of Ruth Mottram (DMI).
 
 ## Author
 
